@@ -5,6 +5,8 @@
 
 I'm a software engineer with an MSc in Software Engineering, working across front-end, mobile, and backend. I care about clean architecture, performance, and using modern AI tooling to build faster without cutting corners.
 
+Most of my day-to-day work lives in private, commercial codebases rather than public repos. Most recently, I worked on CityUnscripted, a travel-experience marketplace, where I owned front-end architecture for a customer-facing PWA: a dynamic UI engine that renders complex booking and payout forms straight from remote JSON, plus the theming and design-token system behind their white-label partner experiences.
+
 ---
 
 ### 🚀 Featured projects
