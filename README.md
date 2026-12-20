@@ -36,7 +36,7 @@ Most of my day-to-day work lives in private, commercial codebases rather than pu
 
 ### 📫 Let's connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-artemstakhov.space-blue?style=flat-square)](https://artemstakhov.space)
+[![Portfolio](https://img.shields.io/badge/Portfolio-artemstakhov.com-blue?style=flat-square)](https://artemstakhov.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artemstakhov/)
 
 Open to remote Frontend / Full Stack / React Native roles in the EU.
